@@ -1,0 +1,222 @@
+{
+ "aestra-skin-care-centre/01-render": {
+  "h": 1819,
+  "w": 1819
+ },
+ "aestra-skin-care-centre/02-axo-ground-first": {
+  "h": 1819,
+  "w": 1819
+ },
+ "aestra-skin-care-centre/03-axo-second-third": {
+  "h": 1819,
+  "w": 1819
+ },
+ "aestra-skin-care-centre/04-section-aa": {
+  "h": 1819,
+  "w": 1819
+ },
+ "aestra-skin-care-centre/05-section-bb": {
+  "h": 1819,
+  "w": 1819
+ },
+ "edin-wood/01-campus-render": {
+  "h": 1819,
+  "w": 1819
+ },
+ "edin-wood/02-concept-diagrams": {
+  "h": 1819,
+  "w": 1819
+ },
+ "edin-wood/03-master-plan": {
+  "h": 1819,
+  "w": 1819
+ },
+ "edin-wood/04-aerial-and-model": {
+  "h": 1819,
+  "w": 3638
+ },
+ "hill-view-heaven/01-aerial-render": {
+  "h": 1819,
+  "w": 1819
+ },
+ "hill-view-heaven/02-master-plan": {
+  "h": 1819,
+  "w": 1819
+ },
+ "hill-view-heaven/03-concept-diagrams": {
+  "h": 1819,
+  "w": 1819
+ },
+ "hill-view-heaven/04-villa-floor-plan": {
+  "h": 1819,
+  "w": 1819
+ },
+ "hill-view-heaven/05-villa-sections": {
+  "h": 1819,
+  "w": 1819
+ },
+ "hill-view-heaven/06-street-render": {
+  "h": 1819,
+  "w": 1819
+ },
+ "hill-view-heaven/07-interior-render": {
+  "h": 1819,
+  "w": 1819
+ },
+ "indian-pavilion/01-render": {
+  "h": 1819,
+  "w": 1819
+ },
+ "indian-pavilion/02-landscape-master-plan": {
+  "h": 1819,
+  "w": 1819
+ },
+ "indian-pavilion/03-concept-diagrams": {
+  "h": 1819,
+  "w": 1819
+ },
+ "indian-pavilion/04-exploded-axonometric": {
+  "h": 1819,
+  "w": 1819
+ },
+ "indian-pavilion/05-time-layers": {
+  "h": 1819,
+  "w": 1819
+ },
+ "indian-pavilion/06-temporary-structure": {
+  "h": 1819,
+  "w": 1819
+ },
+ "indian-pavilion/07-sectional-view": {
+  "h": 1819,
+  "w": 1819
+ },
+ "interior-detail-drawings/01-bedroom-detail-photo": {
+  "h": 1819,
+  "w": 1819
+ },
+ "interior-detail-drawings/02-false-ceiling-ground": {
+  "h": 1819,
+  "w": 1819
+ },
+ "interior-detail-drawings/03-false-ceiling-first": {
+  "h": 1819,
+  "w": 1819
+ },
+ "interior-detail-drawings/04-kitchen-living": {
+  "h": 1819,
+  "w": 1819
+ },
+ "interior-detail-drawings/05-bedrooms-kitchen": {
+  "h": 1819,
+  "w": 1819
+ },
+ "interior-detail-drawings/06-bedroom-details": {
+  "h": 1819,
+  "w": 1819
+ },
+ "interior-detail-drawings/07-bedroom-sections": {
+  "h": 1819,
+  "w": 1819
+ },
+ "interior-detail-drawings/08-bedroom-render": {
+  "h": 1819,
+  "w": 1819
+ },
+ "interior-detail-drawings/09-wardrobe-render": {
+  "h": 1819,
+  "w": 1819
+ },
+ "interior-detail-drawings/10-wardrobe-details": {
+  "h": 1819,
+  "w": 1819
+ },
+ "interior-detail-drawings/11-console-table": {
+  "h": 1819,
+  "w": 1819
+ },
+ "interior-detail-drawings/12-toilet-detail": {
+  "h": 1819,
+  "w": 1819
+ },
+ "interior-detail-drawings/13-toilet-legend": {
+  "h": 1819,
+  "w": 1819
+ },
+ "interior-detail-drawings/14-toilet-sections": {
+  "h": 1819,
+  "w": 1819
+ },
+ "interior-detail-drawings/15-toilet-sections-2": {
+  "h": 1819,
+  "w": 1819
+ },
+ "leon-wave/01-aerial-render": {
+  "h": 1819,
+  "w": 1819
+ },
+ "leon-wave/02-master-plan": {
+  "h": 1819,
+  "w": 1819
+ },
+ "leon-wave/03-concept-diagrams": {
+  "h": 1819,
+  "w": 1819
+ },
+ "leon-wave/04-typical-floor": {
+  "h": 1819,
+  "w": 1819
+ },
+ "leon-wave/05-unit-types": {
+  "h": 1819,
+  "w": 1819
+ },
+ "residence-at-dubai/01-render": {
+  "h": 1819,
+  "w": 1819
+ },
+ "residence-at-dubai/02-ground-floor-plan": {
+  "h": 1819,
+  "w": 1819
+ },
+ "residence-at-dubai/03-first-floor-plan": {
+  "h": 1819,
+  "w": 1819
+ },
+ "residence-at-dubai/04-second-floor-plan": {
+  "h": 1819,
+  "w": 1819
+ },
+ "residence-at-dubai/05-section-aa": {
+  "h": 1819,
+  "w": 1819
+ },
+ "residence-at-dubai/06-section-bb": {
+  "h": 1819,
+  "w": 1819
+ },
+ "residence-at-dubai/07-section-cc": {
+  "h": 1819,
+  "w": 1819
+ },
+ "skywave/01-aerial-render": {
+  "h": 1819,
+  "w": 1819
+ },
+ "skywave/02-podium-plan": {
+  "h": 1819,
+  "w": 1819
+ },
+ "skywave/03-typical-floors": {
+  "h": 1819,
+  "w": 1819
+ },
+ "skywave/04-section-aa": {
+  "h": 2480,
+  "w": 2480
+ },
+ "skywave/05-concept-diagrams": {
+  "h": 2480,
+  "w": 2480
+ }
+}
